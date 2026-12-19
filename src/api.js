@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.BE_API_URL || 'http://localhost:5000/api';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 
 export async function request(path, { token, ...options } = {}) {
   const response = await fetch(`${API_URL}${path}`, {
